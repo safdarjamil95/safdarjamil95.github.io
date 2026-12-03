@@ -1,0 +1,30 @@
+import { publications } from "../data/publications";
+
+type ProjectCardProps = {
+  project: {
+    title: string;
+    problem: string;
+    approach: string;
+    keywords: string[];
+    publications: string[];
+  };
+};
+
+export function ProjectCard({ project }: ProjectCardProps) {
+  return (
+    <article className="entry project">
+      <h3>{project.title}</h3>
+      <p>{project.problem}</p>
+      <p>{project.approach}</p>
+      <p className="entry-meta">{project.keywords.join(" · ")}</p>
+      <h4>Related Publications</h4>
+      <ul className="detail-list">
+        {project.publications.map((title) => {
+          const link = publications.find((publication) => publication.title === title)?.link;
+
+          return <li key={title}>{link ? <a href={link}>{title}</a> : title}</li>;
+        })}
+      </ul>
+    </article>
+  );
+}
