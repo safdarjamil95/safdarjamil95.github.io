@@ -179,10 +179,8 @@ Use the following positioning statement as a starting point:
 
 Provide prominent links to:
 
-- Download Academic CV (primary) and Industry Résumé (secondary)
 - Google Scholar
 - LinkedIn
-- Email
 - ORCID and DBLP, if verified
 
 Do not use an oversized hero banner.
@@ -469,7 +467,7 @@ Maintain two distinct, publicly shareable PDF documents.
 - **Academic CV:** The primary document for faculty searches, academic research roles, and research collaborators. It covers teaching, academic research, publications, academic service, awards, education, and professional experience.
 - **Industry Résumé:** A document for industry hiring teams and technical recruiters. It focuses on systems engineering, technical expertise, professional experience, and relevant research contributions. It excludes teaching experience.
 
-Provide both downloads on the homepage and on a dedicated CV page. Use a filled primary button for the Academic CV and an outlined secondary button for the Industry Résumé. On the CV page, explain each document’s intended audience, display its own last updated date, and include a concise web CV summary.
+Provide both downloads on the dedicated CV page. Use a filled primary button for the Academic CV and an outlined secondary button for the Industry Résumé. On the CV page, explain each document’s intended audience, display its own last updated date, and include a concise web CV summary.
 
 Use these stable paths:
 
@@ -482,7 +480,6 @@ Use the supplied PDFs without generating or modifying their contents. Omit a dow
 
 Include verified professional contact information:
 
-- Professional email address.
 - Institutional or company affiliation.
 - General location.
 - Google Scholar.
@@ -490,7 +487,7 @@ Include verified professional contact information:
 - ORCID.
 - DBLP.
 
-Include a concise statement welcoming research collaboration and academic and industrial research discussions.
+Keep the email address in the downloadable Academic CV and Industry Résumé PDFs. Include a concise statement welcoming research collaboration and academic and industrial research discussions.
 
 Do not expose personal addresses, private telephone numbers, identification information, or non-public personal details.
 

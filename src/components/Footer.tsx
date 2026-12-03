@@ -6,7 +6,7 @@ export function Footer() {
       <div>
         <h2>Contact</h2>
         <address>
-          <a href={profile.links.email.href}>{profile.email}</a>
+          <a href={profile.links.linkedin.href}>{profile.links.linkedin.label}</a>
           <p>{profile.location}</p>
         </address>
       </div>

@@ -4,7 +4,6 @@ export const profile = {
   title: "Systems Researcher | System Software Engineer",
   organization: "MangoBoost Inc.",
   location: "Seoul, South Korea",
-  email: "safdar.jamil@mangoboost.io",
   office: "7Fl. Nambusunhwan-ro 2072, Gwanak-gu, Seoul, South Korea",
   tagline:
     "Building efficient data and storage systems for modern computing and AI workloads.",
@@ -14,7 +13,6 @@ export const profile = {
     "My broader research interests lie at the intersection of computer systems, data management, and hardware–software co-design. I am particularly interested in bridging academic systems research with practical industrial challenges and developing efficient infrastructure for next-generation computing workloads.",
   ],
   links: {
-    email: { label: "Email", href: "mailto:safdar.jamil@mangoboost.io" },
     scholar: {
       label: "Google Scholar",
       href: "https://scholar.google.com/citations?hl=en&user=cLMURSwAAAAJ",
