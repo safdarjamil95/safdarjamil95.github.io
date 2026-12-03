@@ -24,7 +24,13 @@ function App() {
 
       <Section id="about" title="About Me" className="about">
         <div className="biography">
-          {profile.biography.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          {profile.biography.map((paragraph, index) => (
+            <p key={index}>
+              {paragraph.map((part) =>
+                typeof part === "string" ? part : <a key={part.href} href={part.href}>{part.label}</a>,
+              )}
+            </p>
+          ))}
         </div>
       </Section>
 

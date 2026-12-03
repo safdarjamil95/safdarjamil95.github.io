@@ -1,3 +1,8 @@
+const phdAdvisor = {
+  label: "Prof. Youngjae Kim",
+  href: "https://sites.google.com/site/youkim/home",
+};
+
 export const profile = {
   shortName: "Safdar Jamil",
   name: "Safdar Jamil, Ph.D.",
@@ -8,9 +13,13 @@ export const profile = {
   tagline:
     "Building efficient data and storage systems for modern computing and AI workloads.",
   biography: [
-    "I am a systems researcher and System Software Engineer at MangoBoost, South Korea. My research focuses on designing high-performance, scalable, and resource-efficient computer systems, particularly storage systems, key-value databases, distributed data systems, and emerging memory and storage technologies.",
-    "I received my Ph.D. in Computer Science and Engineering from Sogang University under the supervision of Prof. Youngjae Kim. My doctoral research investigated techniques for improving the performance and space efficiency of key-value databases.",
-    "I am particularly interested in bridging academic systems research with practical industrial challenges.",
+    ["I am a systems researcher and System Software Engineer at MangoBoost, South Korea. My research focuses on designing high-performance, scalable, and resource-efficient computer systems, particularly storage systems, key-value databases, distributed data systems, and emerging memory and storage technologies."],
+    [
+      "I received my Ph.D. in Computer Science and Engineering from Sogang University under the supervision of ",
+      phdAdvisor,
+      ". My doctoral research investigated techniques for improving the performance and space efficiency of key-value databases.",
+    ],
+    ["I am particularly interested in bridging academic systems research with practical industrial challenges."],
   ],
   links: {
     scholar: {
@@ -28,9 +37,9 @@ export const education = [
     institution: "Sogang University",
     location: "Seoul, South Korea",
     period: "March 2018 - February 2025",
+    advisor: phdAdvisor,
     details: [
       "Dissertation: Deduplication Approaches for High-Performance and Space-Efficient Key-Value Databases",
-      "Advisor: Prof. Youngjae Kim",
     ],
   },
   {

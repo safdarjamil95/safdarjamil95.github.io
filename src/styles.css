@@ -212,6 +212,11 @@ button:focus-visible {
   margin-top: 2.65rem;
 }
 
+.biography a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
 .biography p + p {
   margin-top: 1.35rem;
 }

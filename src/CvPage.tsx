@@ -58,9 +58,12 @@ export function CvPage() {
                   <p className="entry-meta">{item.period}</p>
                 </div>
                 <p className="entry-meta">{item.institution}, {item.location}</p>
-                {item.details.length > 0 && (
+                {(item.details.length > 0 || item.advisor) && (
                   <ul className="detail-list">
                     {item.details.map((detail) => <li key={detail}>{detail}</li>)}
+                    {item.advisor && (
+                      <li>Advised by <a href={item.advisor.href}>{item.advisor.label}</a></li>
+                    )}
                   </ul>
                 )}
               </article>
