@@ -1,14 +1,7 @@
+import type { Project } from "../data/projects";
 import { publications } from "../data/publications";
 
-type ProjectCardProps = {
-  project: {
-    title: string;
-    problem: string;
-    approach: string;
-    keywords: string[];
-    publications: string[];
-  };
-};
+type ProjectCardProps = { project: Project };
 
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
@@ -17,6 +10,11 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <p>{project.problem}</p>
       <p>{project.approach}</p>
       <p className="entry-meta">{project.keywords.join(" · ")}</p>
+      {project.sourceCode && (
+        <p className="entry-meta">
+          <a href={project.sourceCode.href}>{project.sourceCode.name} source code</a>
+        </p>
+      )}
       <h3>Related Publications</h3>
       <ul className="detail-list">
         {project.publications.map((title) => {

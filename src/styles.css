@@ -338,6 +338,27 @@ button:focus-visible {
   color: var(--muted);
 }
 
+.publication-authors strong {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.publication-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.75rem;
+}
+
+.publication-first-author {
+  padding: 0.1rem 0.5rem;
+  border-radius: 0.25rem;
+  background: #e7eff9;
+  color: var(--navy);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
 .entry a,
 .section-links a,
 .committee-list a,

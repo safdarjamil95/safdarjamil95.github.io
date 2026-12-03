@@ -1,6 +1,14 @@
+export type SourceCode = { name: string; href: string };
+
+export const researchCode = {
+  dedupKV: { name: "DedupKV", href: "https://github.com/safdarjamil95/DedupKV" },
+  f3Tree: { name: "F3-tree", href: "https://github.com/safdarjamil95/F3-tree" },
+} satisfies Record<string, SourceCode>;
+
 export const projects = [
   {
     title: "Deduplication-Enabled LSM-Tree Key-Value Store / DENKV",
+    sourceCode: researchCode.dedupKV,
     problem:
       "LSM-tree key-value stores offer high write throughput but can suffer write amplification, space amplification, and costly duplicate value storage in data-intensive scientific workloads.",
     approach:
@@ -14,6 +22,7 @@ export const projects = [
   },
   {
     title: "NUMA-Aware Persistent B+-Tree and Persistent R-Tree",
+    sourceCode: researchCode.f3Tree,
     problem:
       "Persistent-memory indexing on manycore NUMA systems must balance scalability, consistency, locality, and read-side concurrency.",
     approach:
@@ -38,3 +47,5 @@ export const projects = [
     ],
   },
 ];
+
+export type Project = (typeof projects)[number];
