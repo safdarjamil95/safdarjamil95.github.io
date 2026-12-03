@@ -72,8 +72,6 @@ function App() {
                 </li>
               ))}
             </ul>
-            <h3>Teaching</h3>
-            <p>Delivered seven invited undergraduate lectures in the Department of Computer Science and Engineering at Sogang University.</p>
           </div>
           <div>
             <h3>Peer Review</h3>

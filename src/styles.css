@@ -429,10 +429,6 @@ button:focus-visible {
   color: var(--muted);
 }
 
-.committee-list {
-  margin-bottom: 1.5rem;
-}
-
 .committee-list li + li {
   margin-top: 0.75rem;
 }
