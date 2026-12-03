@@ -647,7 +647,13 @@ button:focus-visible {
 
 .blog-prose table {
   width: 100%;
+  min-width: 30rem;
   font-size: 1rem;
+  overflow-wrap: normal;
+}
+
+.blog-prose :is(th, td):first-child {
+  min-width: 7rem;
 }
 
 .blog-prose th,
