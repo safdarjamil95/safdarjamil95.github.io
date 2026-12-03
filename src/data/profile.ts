@@ -10,7 +10,7 @@ export const profile = {
   biography: [
     "I am a systems researcher and System Software Engineer at MangoBoost, South Korea. My research focuses on designing high-performance, scalable, and resource-efficient computer systems, particularly storage systems, key-value databases, distributed data systems, and emerging memory and storage technologies.",
     "I received my Ph.D. in Computer Science and Engineering from Sogang University under the supervision of Prof. Youngjae Kim. My doctoral research investigated techniques for improving the performance and space efficiency of key-value databases.",
-    "My broader research interests lie at the intersection of computer systems, data management, and hardware–software co-design. I am particularly interested in bridging academic systems research with practical industrial challenges and developing efficient infrastructure for next-generation computing workloads.",
+    "I am particularly interested in bridging academic systems research with practical industrial challenges.",
   ],
   links: {
     scholar: {
