@@ -4,7 +4,7 @@ import { profile } from "../data/profile";
 import { DocumentDownload } from "./DocumentDownload";
 
 export function Hero() {
-  const { scholar, github, linkedin } = profile.links;
+  const { scholar, linkedin } = profile.links;
   const availableDocuments = cvDocuments.filter((entry) => entry.href);
 
   return (
@@ -28,7 +28,6 @@ export function Hero() {
         )}
         <div className="hero-links">
           <a className="profile-link" href={scholar.href} aria-label={scholar.label}>Scholar</a>
-          <a className="profile-link" href={github.href}>{github.label}</a>
           <a className="profile-link" href={linkedin.href}>{linkedin.label}</a>
         </div>
       </div>

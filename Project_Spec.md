@@ -26,7 +26,6 @@ Do not build a generic software developer portfolio. Build a research-oriented p
 Use the following resources as the initial sources of information:
 
 - Existing website: https://sites.google.com/view/safdarjamil95
-- GitHub: https://github.com/safdarjamil95
 - Proposed website URL: https://safdarjamil95.github.io
 - GitHub repository: safdarjamil95/safdarjamil95.github.io
 - Current affiliation: MangoBoost Inc., South Korea
@@ -182,7 +181,6 @@ Provide prominent links to:
 
 - Download Academic CV (primary) and Industry Résumé (secondary)
 - Google Scholar
-- GitHub
 - LinkedIn
 - Email
 - ORCID and DBLP, if verified
@@ -489,7 +487,6 @@ Include verified professional contact information:
 - General location.
 - Google Scholar.
 - LinkedIn.
-- GitHub.
 - ORCID.
 - DBLP.
 

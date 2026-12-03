@@ -18,7 +18,6 @@ export const profile = {
       label: "Google Scholar",
       href: "https://scholar.google.com/citations?hl=en&user=cLMURSwAAAAJ",
     },
-    github: { label: "GitHub", href: "https://github.com/safdarjamil95" },
     linkedin: { label: "LinkedIn", href: "https://www.linkedin.com/in/safdarjamil95" },
     dblp: { label: "DBLP", href: "https://dblp.org/pid/267/9736" },
   },
