@@ -11,6 +11,16 @@ import { publications } from "./data/publications";
 
 const interestIcons = { storage: Database, cpu: Cpu, network: Network, ai: BrainCircuit };
 
+const activityDateFormat = new Intl.DateTimeFormat("en-US", {
+  month: "short",
+  year: "numeric",
+  timeZone: "UTC",
+});
+
+function formatActivityDate(date: string) {
+  return date.length === 4 ? date : activityDateFormat.format(new Date(date));
+}
+
 function App() {
   return (
     <Layout>
@@ -42,9 +52,9 @@ function App() {
 
       <Section id="news" title="Recent News" className="news">
         <ul className="news-list">
-          {recentNews.map(({ date, label, text }) => (
+          {recentNews.map(({ date, text }) => (
             <li key={text}>
-              <time dateTime={date}>{label}</time>
+              <time dateTime={date}>{formatActivityDate(date)}</time>
               <p>{text}</p>
             </li>
           ))}
@@ -74,10 +84,13 @@ function App() {
           <div>
             <h3>Program Committees</h3>
             <ul className="committee-list">
-              {programCommittees.map(({ conference, role, href }) => (
+              {programCommittees.map(({ conference, role, href, invitationDate }) => (
                 <li key={conference}>
                   <a href={href}>{conference}</a>
                   <p>{role}</p>
+                  <p>
+                    Invitation received <time dateTime={invitationDate}>{formatActivityDate(invitationDate)}</time>
+                  </p>
                 </li>
               ))}
             </ul>
