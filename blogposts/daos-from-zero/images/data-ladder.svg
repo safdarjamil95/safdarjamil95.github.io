@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+<title id="t">The DAOS data ladder</title>
+<desc id="d">Nested boxes, outermost to innermost: System (prod), Pool (photos-pool), Container (user-photos), Object (Alice's album), dkey (2024-paris), akey (photo_001), Value (JPEG bytes at an epoch).</desc>
+<style>
+  .bg { fill: #FFFFFF; }
+  .a { fill: #F2F3F1; stroke: #B9C0C3; }
+  .b { fill: #FFFFFF; stroke: #B9C0C3; }
+  .leaf { fill: #F2B705; stroke: #1B2228; }
+  text { fill: #1B2228; font-family: "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; }
+  .k { font-weight: 700; }
+  .ex { font-family: Consolas, Menlo, "Courier New", monospace; font-size: 13px; }
+  .an { fill: #5B656C; font-size: 13px; font-style: italic; text-anchor: end; }
+  .leaf-t { fill: #1B2228; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #1C2226; }
+    .a { fill: #14181B; stroke: #3A454B; }
+    .b { fill: #1C2226; stroke: #3A454B; }
+    text { fill: #E5E8E8; }
+    .an { fill: #9AA5AB; }
+    .leaf-t { fill: #1B2228; }
+  }
+</style>
+<rect x="0" y="0" width="640" height="400" class="bg"/>
+<rect x="10" y="10" width="620" height="380" rx="6" class="a"/>
+<text x="24" y="36"><tspan class="k">System</tspan><tspan dx="10" class="ex">prod</tspan></text><text x="616" y="36" class="an">the warehouse company</text>
+<rect x="24" y="56" width="592" height="324" rx="6" class="b"/>
+<text x="38" y="82"><tspan class="k">Pool</tspan><tspan dx="10" class="ex">photos-pool</tspan></text><text x="602" y="82" class="an">your rented storage unit</text>
+<rect x="38" y="102" width="564" height="268" rx="6" class="a"/>
+<text x="52" y="128"><tspan class="k">Container</tspan><tspan dx="10" class="ex">user-photos</tspan></text><text x="588" y="128" class="an">a labelled box set</text>
+<rect x="52" y="148" width="536" height="212" rx="6" class="b"/>
+<text x="66" y="174"><tspan class="k">Object</tspan><tspan dx="10" class="ex">Alice's album</tspan></text><text x="574" y="174" class="an">a barcoded filing cabinet</text>
+<rect x="66" y="194" width="508" height="156" rx="6" class="a"/>
+<text x="80" y="220"><tspan class="k">dkey</tspan><tspan dx="10" class="ex">2024-paris</tspan></text><text x="560" y="220" class="an">a drawer (picks the aisle)</text>
+<rect x="80" y="240" width="480" height="100" rx="6" class="b"/>
+<text x="94" y="266"><tspan class="k">akey</tspan><tspan dx="10" class="ex">photo_001</tspan></text><text x="546" y="266" class="an">a folder in the drawer</text>
+<rect x="94" y="286" width="452" height="44" rx="6" class="leaf"/>
+<text x="108" y="313" class="leaf-t"><tspan class="k leaf-t">Value</tspan><tspan dx="10" class="ex leaf-t">JPEG bytes @ epoch 42</tspan></text><text x="532" y="313" class="an leaf-t">the pages</text>
+</svg>

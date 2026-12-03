@@ -523,3 +523,158 @@ button:focus-visible {
     gap: 0.5rem;
   }
 }
+
+.blog-page {
+  max-width: 49rem;
+  margin-inline: auto;
+}
+
+.blog-list li {
+  padding-block: 1.1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.blog-list h2 {
+  margin-bottom: 0.35rem;
+  font-size: 1.35rem;
+}
+
+.blog-list p,
+.blog-list time,
+.blog-post-heading time {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.blog-list time,
+.blog-post-heading time {
+  display: block;
+  margin-top: 0.4rem;
+}
+
+.blog-back,
+.blog-prose a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.blog-back {
+  display: inline-block;
+  margin-bottom: 0.9rem;
+  font-size: 1rem;
+}
+
+.blog-post-heading {
+  margin-bottom: 1.7rem;
+}
+
+.blog-post-heading .page-title {
+  margin-bottom: 0.3rem;
+}
+
+.blog-prose {
+  overflow-wrap: anywhere;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.blog-prose > * + *,
+.blog-prose details > * + * {
+  margin-top: 1rem;
+}
+
+.blog-prose h2,
+.blog-prose h3,
+.blog-prose h4 {
+  margin-top: 1.8rem;
+  margin-bottom: 0.55rem;
+}
+
+.blog-prose h2 {
+  font-size: 1.45rem;
+}
+
+.blog-prose ol,
+.blog-prose ul {
+  padding-left: 1.45rem;
+}
+
+.blog-prose ol {
+  list-style: decimal;
+}
+
+.blog-prose ul {
+  list-style: disc;
+}
+
+.blog-prose li + li {
+  margin-top: 0.35rem;
+}
+
+.blog-prose blockquote {
+  padding: 0.65rem 0.9rem;
+  border-left: 0.2rem solid var(--blue);
+  background: var(--panel);
+}
+
+.blog-prose img {
+  height: auto;
+  max-width: 100%;
+  margin-inline: auto;
+  border-radius: 0.35rem;
+}
+
+.blog-prose pre,
+.blog-table {
+  overflow-x: auto;
+}
+
+.blog-prose pre,
+.blog-prose :not(pre) > code {
+  background: var(--panel);
+  border-radius: 0.25rem;
+}
+
+.blog-prose pre {
+  padding: 0.9rem;
+  font-size: 0.92rem;
+  overflow-wrap: normal;
+}
+
+.blog-prose :not(pre) > code {
+  padding: 0.1rem 0.25rem;
+}
+
+.blog-prose table {
+  width: 100%;
+  font-size: 1rem;
+}
+
+.blog-prose th,
+.blog-prose td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.55rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.blog-prose th {
+  background: var(--panel);
+}
+
+.blog-prose details {
+  border: 1px solid var(--rule);
+  border-radius: 0.45rem;
+  padding: 0.65rem 0.85rem;
+}
+
+.blog-prose summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.blog-prose summary:focus-visible,
+.blog-table:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}

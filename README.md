@@ -8,6 +8,7 @@ Academic and industry portfolio built with React, TypeScript, Vite, and Tailwind
 .
 ├── .github/workflows/deploy.yml
 ├── assets/                     Photo and downloadable PDFs
+├── blogposts/                  Markdown blog posts and images
 ├── cv/index.html               CV page entry point
 ├── publications/index.html     Publications page entry point
 ├── research/index.html         Research page entry point
@@ -58,3 +59,21 @@ Replace the public PDF at its existing path to keep bookmarked download URLs wor
 - Industry Résumé: `assets/pdf/Safdar_Jamil_Industry_Resume.pdf`
 
 Update the corresponding ISO date in `src/data/cvDocuments.ts`, then rebuild. Use the supplied PDFs as-is and keep private working copies outside the public asset paths. The build omits the download link for any missing PDF. The dedicated page is available at `/cv/`.
+
+## Publishing blog posts
+
+Add a Markdown file to `blogposts/`. Use lowercase file and folder names with hyphens. Each file starts with YAML front matter, for example:
+
+```markdown
+---
+title: "A Short Note on Storage"
+description: "A short description shown on the blog index."
+date: 2026-12-03
+---
+
+Write the post here. Use `##` for section headings.
+```
+
+A file such as `blogposts/storage-note.md` publishes at `/blog/storage-note/`. Put a series in its own folder and use `index.md` as its landing page. The DAOS series uses `blogposts/daos-from-zero/`. Relative Markdown chapter links and images alongside the posts are resolved during the build. Put working drafts under `blogposts/drafts/`, which is excluded from Git and from the build.
+
+Open `/blog/` on the local development server to review posts. Push approved Markdown and images to `main` to publish them through the GitHub Pages workflow.

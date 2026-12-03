@@ -2,3 +2,6 @@ node_modules
 dist
 *.tsbuildinfo
 .DS_Store
+/assets/daos-from-zero-blog/PUBLISHING-NOTES.md
+/blogposts/**/PUBLISHING-NOTES.md
+/blogposts/**/drafts/

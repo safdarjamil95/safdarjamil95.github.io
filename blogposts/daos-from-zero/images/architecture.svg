@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="t d">
+<title id="t">DAOS architecture: who talks to whom</title>
+<desc id="d">Apps on a client machine send data straight to daos_engine on a storage machine over CaRT and RDMA. Management messages from daos_agent and dmg go to daos_server over gRPC. Inside each machine, local programs talk over dRPC.</desc>
+<style>
+  .bg { fill: #FFFFFF; }
+  .zone { fill: #F2F3F1; stroke: #D4D9DA; }
+  .box { fill: #FFFFFF; stroke: #1B2228; stroke-width: 1.2; }
+  .tgt { fill: #F2B705; stroke: #1B2228; }
+  text { fill: #1B2228; font-family: "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; }
+  .zt { font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #5B656C; }
+  .bt { text-anchor: middle; font-weight: 700; }
+  .mono { font-family: Consolas, Menlo, "Courier New", monospace; }
+  .tt { text-anchor: middle; font-family: Consolas, Menlo, monospace; font-size: 13px; font-weight: 700; fill: #1B2228; }
+  .lt { font-size: 12px; fill: #5B656C; }
+  .mid { text-anchor: middle; } .end { text-anchor: end; }
+  .strong { fill: #1B2228; font-weight: 700; }
+  .ln-d { stroke: #F2B705; stroke-width: 7; fill: none; }
+  .ln-c { stroke: #5B656C; stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+  .ln-l { stroke: #5B656C; stroke-width: 1.5; stroke-dasharray: 2 3; }
+  .ah-d { fill: #F2B705; } .ah-c { fill: #5B656C; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #1C2226; }
+    .zone { fill: #14181B; stroke: #2E373C; }
+    .box { fill: #1C2226; stroke: #E5E8E8; }
+    text, .strong { fill: #E5E8E8; }
+    .zt, .lt { fill: #9AA5AB; }
+    .tt { fill: #1B2228; }
+    .ln-c, .ln-l { stroke: #9AA5AB; } .ah-c { fill: #9AA5AB; }
+  }
+</style>
+<defs>
+  <marker id="mk-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah-d"/></marker>
+  <marker id="mk-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah-c"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="400" class="bg"/>
+
+<rect x="20" y="30" width="250" height="230" rx="6" class="zone"/>
+<text x="36" y="54" class="zt">YOUR COMPUTER · client</text>
+<rect x="40" y="72" width="210" height="40" rx="4" class="box"/><text x="145" y="97" class="bt">your app</text>
+<rect x="40" y="128" width="210" height="40" rx="4" class="box"/><text x="145" y="153" class="bt mono">libdaos</text>
+<rect x="40" y="200" width="210" height="40" rx="4" class="box"/><text x="145" y="225" class="bt mono">daos_agent</text>
+<line x1="145" y1="168" x2="145" y2="200" class="ln-l"/><text x="153" y="188" class="lt">dRPC</text>
+
+<rect x="490" y="30" width="250" height="300" rx="6" class="zone"/>
+<text x="506" y="54" class="zt">STORAGE COMPUTER · server</text>
+<rect x="510" y="72" width="210" height="124" rx="4" class="box"/><text x="615" y="94" class="bt mono">daos_engine (C)</text>
+<rect x="522" y="112" width="40" height="40" rx="3" class="tgt"/><rect x="570" y="112" width="40" height="40" rx="3" class="tgt"/>
+<rect x="618" y="112" width="40" height="40" rx="3" class="tgt"/><rect x="666" y="112" width="40" height="40" rx="3" class="tgt"/>
+<text x="542" y="137" class="tt">t0</text><text x="590" y="137" class="tt">t1</text><text x="638" y="137" class="tt">t2</text><text x="686" y="137" class="tt">t3</text>
+<text x="615" y="180" class="lt mid">targets = robot aisles</text>
+<rect x="510" y="250" width="210" height="44" rx="4" class="box"/><text x="615" y="277" class="bt mono">daos_server (Go)</text>
+<line x1="615" y1="196" x2="615" y2="250" class="ln-l"/><text x="623" y="227" class="lt">dRPC</text>
+
+<rect x="40" y="300" width="210" height="44" rx="4" class="box"/><text x="145" y="327" class="bt"><tspan class="mono">dmg</tspan> (admin's laptop)</text>
+
+<path d="M250,148 H504" class="ln-d" marker-end="url(#mk-d)"/>
+<text x="377" y="138" class="lt mid strong">your data · CaRT + RDMA</text>
+<path d="M250,220 H400 V262 H504" class="ln-c" marker-end="url(#mk-c)"/>
+<path d="M250,322 H400 V282 H504" class="ln-c" marker-end="url(#mk-c)"/>
+<text x="392" y="300" class="lt end">management · gRPC + TLS</text>
+
+<rect x="20" y="366" width="28" height="6" class="tgt" stroke="none"/><text x="56" y="373" class="lt">carries your data</text>
+<line x1="190" y1="369" x2="218" y2="369" class="ln-c"/><text x="226" y="373" class="lt">management messages only</text>
+<line x1="420" y1="369" x2="448" y2="369" class="ln-l"/><text x="456" y="373" class="lt">dRPC: a local line inside one machine</text>
+</svg>
