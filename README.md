@@ -9,6 +9,8 @@ Academic and industry portfolio built with React, TypeScript, Vite, and Tailwind
 ├── .github/workflows/deploy.yml
 ├── assets/                     Photo and downloadable PDFs
 ├── cv/index.html               CV page entry point
+├── publications/index.html     Publications page entry point
+├── research/index.html         Research page entry point
 ├── index.html                  Homepage entry point
 ├── src/components/             Shared layout and presentation
 ├── src/data/                   Profile, research, and publication content

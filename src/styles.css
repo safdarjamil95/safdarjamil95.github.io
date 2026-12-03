@@ -298,8 +298,15 @@ button:focus-visible {
   margin-top: 0.35rem;
 }
 
-.entry h4:not(.entry-heading h4) {
+.entry h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.project h3 {
   margin-top: 0.75rem;
+  font-size: 1.0625rem;
 }
 
 .entry .entry-meta {
@@ -323,7 +330,7 @@ button:focus-visible {
   margin-top: 0.55rem;
 }
 
-.publication h3 {
+.publication h2 {
   font-size: 1.125rem;
 }
 
@@ -362,11 +369,11 @@ button:focus-visible {
   margin-top: 0.3rem;
 }
 
-.cv-intro {
+.content-page {
   padding-block: 2.5rem;
 }
 
-.cv-intro h1 {
+.page-title {
   font-size: clamp(1.9rem, 3.25vw, 2.375rem);
   margin-bottom: 1.4rem;
 }

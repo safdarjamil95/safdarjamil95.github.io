@@ -1,13 +1,9 @@
 import { BrainCircuit, Cpu, Database, Network } from "lucide-react";
 import { Hero } from "./components/Hero";
 import { Layout } from "./components/Layout";
-import { ProjectCard } from "./components/ProjectCard";
-import { PublicationItem } from "./components/PublicationItem";
 import { Section } from "./components/Section";
 import { programCommittees, recentNews, reviewing } from "./data/activities";
 import { profile, researchInterests } from "./data/profile";
-import { projects } from "./data/projects";
-import { publications } from "./data/publications";
 
 const interestIcons = { storage: Database, cpu: Cpu, network: Network, ai: BrainCircuit };
 
@@ -59,24 +55,6 @@ function App() {
             </li>
           ))}
         </ul>
-      </Section>
-
-      <Section id="research" title="Research">
-        <div id="projects" className="entry-list">
-          {projects.map((project) => <ProjectCard key={project.title} project={project} />)}
-        </div>
-      </Section>
-
-      <Section id="publications" title="Publications">
-        <div className="section-links">
-          <a href={profile.links.scholar.href}>{profile.links.scholar.label}</a>
-          <a href={profile.links.dblp.href}>{profile.links.dblp.label}</a>
-        </div>
-        <div className="entry-list">
-          {publications.map((publication) => (
-            <PublicationItem key={publication.title} publication={publication} />
-          ))}
-        </div>
       </Section>
 
       <Section id="service" title="Academic Service">

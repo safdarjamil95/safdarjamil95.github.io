@@ -16,8 +16,8 @@ const cvPublications = publications.filter((publication) =>
 export function CvPage() {
   return (
     <Layout page="cv">
-      <section className="cv-intro" aria-labelledby="cv-title">
-        <h1 id="cv-title">Curriculum Vitae and Professional Résumé</h1>
+      <section className="content-page" aria-labelledby="cv-title">
+        <h1 id="cv-title" className="page-title">Curriculum Vitae and Professional Résumé</h1>
         <div className="cv-documents">
           {cvDocuments.map((entry) => (
             <section key={entry.id} className="cv-document" aria-labelledby={entry.id}>

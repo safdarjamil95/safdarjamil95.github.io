@@ -6,7 +6,7 @@ export default defineConfig({
   base: "./",
   build: {
     rollupOptions: {
-      input: ["index.html", "cv/index.html"],
+      input: ["index.html", "research/index.html", "publications/index.html", "cv/index.html"],
       output: {
         assetFileNames: ({ names }) =>
           names.some((name) => /^Safdar_Jamil_(Academic_CV|Industry_Resume)\.pdf$/.test(name))

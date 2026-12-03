@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { Footer } from "./Footer";
-import { Navbar } from "./Navbar";
+import { Navbar, type PortfolioPage } from "./Navbar";
 
-export function Layout({ page = "home", children }: { page?: "home" | "cv"; children: ReactNode }) {
+export function Layout({ page = "home", children }: { page?: PortfolioPage; children: ReactNode }) {
   return (
     <div id="home" className="page">
       <a className="skip-link" href="#main-content">Skip to content</a>

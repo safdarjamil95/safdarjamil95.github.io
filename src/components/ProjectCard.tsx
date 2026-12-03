@@ -13,11 +13,11 @@ type ProjectCardProps = {
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <article className="entry project">
-      <h3>{project.title}</h3>
+      <h2>{project.title}</h2>
       <p>{project.problem}</p>
       <p>{project.approach}</p>
       <p className="entry-meta">{project.keywords.join(" · ")}</p>
-      <h4>Related Publications</h4>
+      <h3>Related Publications</h3>
       <ul className="detail-list">
         {project.publications.map((title) => {
           const link = publications.find((publication) => publication.title === title)?.link;

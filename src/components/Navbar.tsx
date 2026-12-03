@@ -1,15 +1,17 @@
 import { useEffect, useState } from "react";
 import { profile } from "../data/profile";
 
+export type PortfolioPage = "home" | "research" | "publications" | "cv";
+
 const links = [
   { label: "Home", id: "home" },
-  { label: "Research", id: "research" },
-  { label: "Publications", id: "publications" },
-  { label: "CV", id: "cv" },
+  { label: "Research", id: "research", path: "research/" },
+  { label: "Publications", id: "publications", path: "publications/" },
+  { label: "CV", id: "cv", path: "cv/" },
   { label: "Service", id: "service" },
 ];
 
-export function Navbar({ page }: { page: "home" | "cv" }) {
+export function Navbar({ page }: { page: PortfolioPage }) {
   const [currentHash, setCurrentHash] = useState(() => window.location.hash || "#home");
 
   useEffect(() => {
@@ -19,21 +21,20 @@ export function Navbar({ page }: { page: "home" | "cv" }) {
     return () => window.removeEventListener("hashchange", updateHash);
   }, []);
 
-  const onCvPage = page === "cv";
-  const homePath = onCvPage ? "../" : "";
-  const cvPath = onCvPage ? "./" : "./cv/";
-  const currentMode = onCvPage ? "page" : "location";
+  const onHomePage = page === "home";
+  const homePath = onHomePage ? "" : "../";
+  const rootPath = onHomePage ? "./" : "../";
 
   return (
     <header className="site-header">
       <a className="site-name" href={`${homePath}#home`}>{profile.shortName}</a>
       <nav aria-label="Main navigation">
         <ul className="site-nav">
-          {links.map(({ label, id }) => {
+          {links.map(({ label, id, path }) => {
             const sectionHash = `#${id}`;
-            const cvLink = id === "cv";
-            const href = cvLink ? cvPath : homePath + sectionHash;
-            const current = onCvPage ? cvLink : !cvLink && currentHash === sectionHash;
+            const href = path ? rootPath + path : homePath + sectionHash;
+            const current = path ? id === page : onHomePage && currentHash === sectionHash;
+            const currentMode = path ? "page" : "location";
 
             return (
               <li key={id}>
