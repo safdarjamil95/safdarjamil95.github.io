@@ -9,7 +9,7 @@ export const cvDocuments = [
     id: "academic-cv",
     title: "Academic CV",
     filename: "Safdar_Jamil_Academic_CV.pdf",
-    updated: "2026-12-03",
+    updated: "2026-12-07",
     primary: true,
     description:
       "For faculty searches, academic research roles, and research collaborators. It covers publications, teaching, academic service, awards, education, and professional experience.",
@@ -18,7 +18,7 @@ export const cvDocuments = [
     id: "industry-resume",
     title: "Industry Résumé",
     filename: "Safdar_Jamil_Industry_Resume.pdf",
-    updated: "2026-12-03",
+    updated: "2026-12-07",
     primary: false,
     description:
       "For industry hiring teams and technical recruiters. It focuses on systems engineering, technical skills, professional experience, and relevant research contributions.",
